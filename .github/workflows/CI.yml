@@ -38,6 +38,7 @@ jobs:
                   name: dist
                   path: dist/portfolio/browser
                   retention-days: 1
+                  include-hidden-files: true
 
     deploy:
         name: Deploy to GitHub Pages
@@ -63,7 +64,7 @@ jobs:
               run: ls -la ./dist/portfolio/browser
 
             - name: Create CNAME file
-              run: echo "alexZ7000.com.br" > ./dist/portfolio/browser/CNAME
+              run: echo "alexz7000.com.br" > ./dist/portfolio/browser/CNAME
 
             - name: Deploy to GitHub Pages
               uses: peaceiris/actions-gh-pages@v4

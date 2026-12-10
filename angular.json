@@ -23,7 +23,9 @@
                         "browser": "src/main.ts",
                         "tsConfig": "tsconfig.app.json",
                         "stylePreprocessorOptions": {
-                            "includePaths": ["src/styles"]
+                            "includePaths": [
+                                "src/styles"
+                            ]
                         },
                         "inlineStyleLanguage": "scss",
                         "assets": [
@@ -31,9 +33,16 @@
                                 "glob": "**/*",
                                 "input": "public"
                             },
+                            {
+                                "glob": "**/*",
+                                "input": "public/.well-known",
+                                "output": ".well-known"
+                            },
                             "src/assets"
                         ],
-                        "styles": ["src/styles.scss"],
+                        "styles": [
+                            "src/styles.scss"
+                        ],
                         "server": "src/main.server.ts",
                         "outputMode": "server",
                         "ssr": {
@@ -96,7 +105,9 @@
                 "test": {
                     "builder": "@angular/build:unit-test",
                     "options": {
-                        "setupFiles": ["src/testing/test-setup.ts"]
+                        "setupFiles": [
+                            "src/testing/test-setup.ts"
+                        ]
                     }
                 }
             }
