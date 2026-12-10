@@ -1,0 +1,4 @@
+Contact: mailto:contato@alexz7000.com.br
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: pt-BR, pt, en
+Canonical: https://alexz7000.com.br/.well-known/security.txt
